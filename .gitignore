@@ -1,0 +1,9 @@
+# test artifacts
+test/test.pptx
+test/test_before.pptx
+test/test_after.pptx
+test/before.png
+test/after.png
+build/GroupScaleText.ppam
+build/probe_*
+__pycache__/

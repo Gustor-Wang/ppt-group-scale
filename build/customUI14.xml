@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="RibbonOnLoad">
+  <ribbon>
+    <tabs>
+      <tab id="GrpScaleTab" label="组合缩放">
+        <group id="GrpScaleGroup" label="等比缩放（含文字）">
+          <button id="BtnScaleGroup" label="组合等比缩放" size="large" onAction="BtnScaleGroup_Click"
+                  screentip="组合等比缩放（含文字）"
+                  supertip="按百分比缩放选中的组合或多个元素；文字字号、行距、文本框边距、线条粗细同步等比缩放，图片与文字保持对齐。"/>
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
