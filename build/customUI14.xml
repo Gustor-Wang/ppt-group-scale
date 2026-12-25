@@ -3,10 +3,33 @@
   <ribbon>
     <tabs>
       <tab id="GrpScaleTab" label="组合缩放">
-        <group id="GrpScaleGroup" label="等比缩放（含文字）">
-          <button id="BtnScaleGroup" label="组合等比缩放" size="large" onAction="BtnScaleGroup_Click"
-                  screentip="组合等比缩放（含文字）"
-                  supertip="按百分比缩放选中的组合或多个元素；文字字号、行距、文本框边距、线条粗细同步等比缩放，图片与文字保持对齐。"/>
+        <group id="GrpScaleMain" label="交互调节">
+          <button id="BtnScaleSlider" label="缩放滑块" size="large"
+                  imageMso="ZoomCurrent100"
+                  onAction="BtnScaleSlider_Click"
+                  screentip="组合等比缩放滑块（实时预览）"
+                  supertip="打开浮动滑块面板，拖动即可实时预览组合或多个元素的等比缩放效果；文字字号、间距、边距和线条粗细同步缩放，不会误加黑框。"/>
+          <button id="BtnScaleInput" label="输入比例…" size="large"
+                  imageMso="SizeAndPosition"
+                  onAction="BtnScaleInput_Click"
+                  screentip="手动输入百分比缩放"
+                  supertip="弹出输入框按精确百分比（1% ~ 2000%）缩放选中内容。"/>
+        </group>
+        <group id="GrpScaleQuick" label="快捷缩放">
+          <box id="BoxQuick1" boxStyle="vertical">
+            <button id="BtnScale50"  label="50%"  tag="0.50" onAction="BtnQuickScale_Click" screentip="缩放到 50%"/>
+            <button id="BtnScale75"  label="75%"  tag="0.75" onAction="BtnQuickScale_Click" screentip="缩放到 75%"/>
+            <button id="BtnScale80"  label="80%"  tag="0.80" onAction="BtnQuickScale_Click" screentip="缩放到 80%"/>
+          </box>
+          <box id="BoxQuick2" boxStyle="vertical">
+            <button id="BtnScale90"  label="90%"  tag="0.90" onAction="BtnQuickScale_Click" screentip="缩放到 90%"/>
+            <button id="BtnScale110" label="110%" tag="1.10" onAction="BtnQuickScale_Click" screentip="放大到 110%"/>
+            <button id="BtnScale125" label="125%" tag="1.25" onAction="BtnQuickScale_Click" screentip="放大到 125%"/>
+          </box>
+          <box id="BoxQuick3" boxStyle="vertical">
+            <button id="BtnScale150" label="150%" tag="1.50" onAction="BtnQuickScale_Click" screentip="放大到 150%"/>
+            <button id="BtnScale200" label="200%" tag="2.00" onAction="BtnQuickScale_Click" screentip="放大到 200%"/>
+          </box>
         </group>
       </tab>
     </tabs>
